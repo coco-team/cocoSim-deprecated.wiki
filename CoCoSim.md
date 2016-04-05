@@ -1,6 +1,4 @@
-# CoCoSim Manual
 
-TBD
 
 ## CoCoSim Supported Simulink Blocks ##
 
